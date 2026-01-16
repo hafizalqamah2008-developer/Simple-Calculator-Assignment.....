@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./Assets/calculator.png" type="image/x-icon">
+</head>
+<body>
+<div class="calculator">
+    <div class="display">
+        <div class="small" id="small-screen"></div>
+        <div class="result" id="result-screen"></div>
+    </div>
+
+    <div class="buttons">
+        <button class="dark" onClick="editScreen('C')">C</button>
+        <button class="dark" onClick="editScreen('del')">Del</button>
+        <button class="dark" onClick="editScreen('%')">%</button>
+        <button class="operator" onClick="editScreen('/')">/</button>
+
+        <button onClick="editScreen('7')">7</button>
+        <button onClick="editScreen('8')">8</button>
+        <button onClick="editScreen('9')">9</button>
+        <button class="operator" onClick="editScreen('*')">*</button>
+
+        <button onClick="editScreen('4')">4</button>
+        <button onClick="editScreen('5')">5</button>
+        <button onClick="editScreen('6')">6</button>
+        <button class="operator" onClick="editScreen('-')">-</button>
+
+        <button onClick="editScreen('1')">1</button>
+        <button onClick="editScreen('2')">2</button>
+        <button onClick="editScreen('3')">3</button>
+        <button class="operator" onClick="editScreen('+')">+</button>
+
+        <button class="zero" onClick="editScreen('0')">0</button>
+        <button onClick="editScreen('.')">.</button>
+        <button class="equal" onClick="calculator()">=</button>
+    </div>
+</div>
+      <script src="./app.js"></script>
+</body>
+</html>
